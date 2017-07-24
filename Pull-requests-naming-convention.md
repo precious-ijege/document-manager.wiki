@@ -2,7 +2,7 @@
 
 First, add a descriptive title.
 
-** Example:
+**Example:**
 
 Add email login
 
