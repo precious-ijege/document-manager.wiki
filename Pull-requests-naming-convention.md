@@ -1,12 +1,12 @@
-###Naming Pull Requests
+### Naming Pull Requests
 
 First, add a descriptive title.
 
-**Example:
+** Example:
 
 Add email login
 
-    ###Pull Request Description Template###
+    ### Pull Request Description Template###
 
     The description should contain the following headings and the related content:
 
